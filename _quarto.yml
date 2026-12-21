@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Amilcar Ferraz Farina"
+  description: "Publicações sobre políticas públicas, cultura, educação musical e ciência de dados"
+  navbar:
+    background: light
+    right:
+      - text: ORCID
+        href: https://orcid.org/0009-0000-5263-4919
+      - text: Substack
+        href: https://amilcarferrazfarina.substack.com
+      - text: Código e dados
+        href: https://micadw.github.io
+format:
+  html:
+    theme: [cosmo, estilo.scss]
+    toc: true
+    toc-title: "Nesta página"
+    toc-depth: 2
+lang: pt-BR
